@@ -1,0 +1,148 @@
+.app {
+  color: #f5f7ff;
+  min-height: 100vh;
+  padding: 48px 20px 64px;
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-size: 12px;
+  color: #8b93a7;
+  margin: 0;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 3vw, 3.2rem);
+  margin: 0;
+  font-weight: 600;
+}
+
+.subtitle {
+  margin: 0;
+  color: #b4bdd3;
+  max-width: 640px;
+}
+
+.panel {
+  background: rgba(14, 20, 33, 0.8);
+  border: 1px solid #1f2a44;
+  padding: 24px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.label {
+  font-weight: 600;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  padding: 16px;
+  font-size: 16px;
+  border-radius: 12px;
+  border: 1px solid #26314e;
+  background: #0b1220;
+  color: #f5f7ff;
+  min-height: 180px;
+}
+
+textarea:focus {
+  outline: 2px solid #5b8cff;
+  border-color: transparent;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+button {
+  background: linear-gradient(135deg, #4f6cff, #6f7bff);
+  border: none;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+button:not(:disabled):hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 24px rgba(79, 108, 255, 0.35);
+}
+
+.hint {
+  color: #8b93a7;
+  font-size: 14px;
+}
+
+.error {
+  color: #ff7a7a;
+  margin: 0;
+}
+
+.results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.result-card {
+  background: #0f1626;
+  border: 1px solid #1d2842;
+  border-radius: 16px;
+  padding: 18px;
+  min-height: 160px;
+}
+
+.result-card h2 {
+  font-size: 16px;
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #cfd6ea;
+}
+
+.result-card p {
+  margin: 0;
+  color: #9aa6c7;
+  white-space: pre-wrap;
+}
+
+.raw-response {
+  background: #0d1424;
+  border-radius: 16px;
+  padding: 18px;
+  border: 1px dashed #2a3553;
+}
+
+.raw-response pre {
+  white-space: pre-wrap;
+  margin: 0;
+  color: #9aa6c7;
+  font-size: 14px;
+}
